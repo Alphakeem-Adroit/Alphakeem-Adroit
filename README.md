@@ -4,8 +4,6 @@
 
 I build backend systems that support real business operations, with a focus on data integrity, application security, maintainability and reliable API integrations.
 
----
-
 ## Technical Expertise
 
 - **Backend:** Python, Django, Django REST Framework
@@ -14,8 +12,6 @@ I build backend systems that support real business operations, with a focus on d
 - **Security:** Authentication, authorisation, OTP, role-based access control
 - **Testing & Documentation:** Django Test Framework, Postman, OpenAPI, Swagger
 - **Development & Deployment:** Git, GitHub, Linux, Render, cPanel
-
----
 
 ## Engineering Experience
 
@@ -29,27 +25,19 @@ My commercial development experience includes:
 - Automated communications and scheduled background operations.
 - Database modelling, transactions and data validation.
 
----
-
 ## Professional Background
 
 Alongside my software engineering experience, I have seven years of experience in communications and IT operations within the Nigerian Navy.
 
 This background informs my approach to system reliability, technical troubleshooting, operational security and accountability.
 
----
-
 ## Open to Opportunities
 
 Available for remote backend engineering roles, freelance contracts, API development, technical troubleshooting and software development collaborations.
 
----
-
 ## GitHub Activity
 
 ![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=Alphakeem-Adroit&theme=transparent&hide_border=true&layout=compact)
-
----
 
 ## Connect With Me
 
