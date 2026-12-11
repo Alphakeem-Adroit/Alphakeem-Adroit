@@ -1,87 +1,51 @@
-# Hello, I'm Busari Akeem Tunde 👋🏾
+# Busari Akeem Tunde
 
-### Backend Software Engineer | Python • Django • REST APIs • PostgreSQL
+**Backend Software Engineer | Python, Django & REST APIs**
 
-I’m a backend-focused software engineer building reliable, maintainable, and scalable web systems with **Python, Django, Django REST Framework, and relational databases**.
-
-My work focuses on the engineering behind real-world products: API design, authentication and authorization, database modelling, e-commerce systems, payment integrations, business logic, and production deployment.
-
-I also have frontend and product design experience, which helps me understand the complete product lifecycle and collaborate effectively across engineering and design teams.
-
-Currently, I’m deepening my expertise in **backend architecture, PostgreSQL, Docker, Redis, background processing, CI/CD, cloud infrastructure, and system design**.
+I build backend systems that support real business operations, with a focus on data integrity, application security, maintainability and reliable API integrations.
 
 ---
 
-## What I Work On
+## Technical Expertise
 
-- RESTful API design and development
-- Backend architecture with Django and Django REST Framework
-- Authentication, authorization and role-based access control
-- Relational database design and optimization
-- E-commerce, inventory and order management systems
-- Payment gateway integrations and webhook processing
-- Background processing and asynchronous systems
-- Automated testing and API validation
-- CI/CD and production deployment
-- Backend performance, reliability and security
+- **Backend:** Python, Django, Django REST Framework
+- **Databases:** PostgreSQL, MySQL, MariaDB, SQLite
+- **Frontend:** React.js, JavaScript, HTML, CSS, Tailwind CSS
+- **Security:** Authentication, authorisation, OTP, role-based access control
+- **Testing & Documentation:** Django Test Framework, Postman, OpenAPI, Swagger
+- **Development & Deployment:** Git, GitHub, Linux, Render, cPanel
 
 ---
 
-## Core Stack
+## Engineering Experience
 
-### Backend
+My commercial development experience includes:
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat-square&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
-
-### Infrastructure & Engineering
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white)
-
-### Currently Deepening
-
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-
-### Supporting Technologies
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+- RESTful API architecture and implementation.
+- Customer authentication and administrative access control.
+- E-commerce, inventory and order management systems.
+- Third-party API and payment gateway integrations.
+- Community platforms and content management systems.
+- Automated communications and scheduled background operations.
+- Database modelling, transactions and data validation.
 
 ---
 
-## Engineering Focus
+## Professional Background
 
-I’m particularly interested in the problems that emerge when software moves beyond basic CRUD:
+Alongside my software engineering experience, I have seven years of experience in communications and IT operations within the Nigerian Navy.
 
-- How should data be modelled as a system grows?
-- How do we prevent duplicate or inconsistent transactions?
-- How should background work be processed reliably?
-- Where does caching improve performance?
-- How should APIs handle authentication, permissions and rate limits?
-- How do we design systems that remain maintainable as features increase?
-- How do we safely deploy, observe and evolve production applications?
+This background informs my approach to system reliability, technical troubleshooting, operational security and accountability.
 
-I document these decisions through clean Git history, pull requests, tests, technical documentation and versioned releases.
+---
+
+## Open to Opportunities
+
+Available for remote backend engineering roles, freelance contracts, API development, technical troubleshooting and software development collaborations.
 
 ---
 
 ## GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.shion.dev/api?username=Alphakeem-Adroit&theme=transparent&hide_border=true&show_icons=true)
 
 ![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=Alphakeem-Adroit&theme=transparent&hide_border=true&layout=compact)
 
@@ -92,7 +56,3 @@ I document these decisions through clean Git history, pull requests, tests, tech
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Busari_Akeem_Tunde-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/akeem-tunde-busari)
 [![Portfolio](https://img.shields.io/badge/Portfolio-View_Work-000000?style=flat-square&logo=firefox&logoColor=white)](https://alphakeem.adroittechlab.com)
 [![Email](https://img.shields.io/badge/Email-alphakeem12@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:busariabdulhakeem@gmail.com)
-
----
-
-> Building backend systems with an emphasis on reliability, maintainability, and real-world impact.
