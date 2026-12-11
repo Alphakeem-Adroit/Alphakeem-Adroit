@@ -43,4 +43,4 @@ Available for remote backend engineering roles, freelance contracts, API develop
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Busari_Akeem_Tunde-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/akeem-tunde-busari)
 [![Portfolio](https://img.shields.io/badge/Portfolio-View_Work-000000?style=flat-square&logo=firefox&logoColor=white)](https://alphakeem.adroittechlab.com)
-[![Email](https://img.shields.io/badge/Email-alphakeem12@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:busariabdulhakeem@gmail.com)
+[![Email](https://img.shields.io/badge/Email-busariabdulhakeem@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:busariabdulhakeem@gmail.com)
